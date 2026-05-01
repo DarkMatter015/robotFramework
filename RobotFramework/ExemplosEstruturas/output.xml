@@ -1,0 +1,266 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.3.2 (Python 3.13.5 on win32)" generated="2025-07-13T13:26:22.008422" rpa="false" schemaversion="5">
+<suite id="s1" name="UsandoLoops" source="c:\Projects\CursoUdemy\RobotFramework\ExemplosEstruturas\UsandoLoops.robot">
+<test id="s1-t1" name="Teste percorre números" line="30">
+<kw name="Precorre lista FOR">
+<kw name="Log To Console" owner="BuiltIn">
+<arg>${\n}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2025-07-13T13:26:22.078666" elapsed="0.000575"/>
+</kw>
+<for flavor="IN">
+<iter>
+<if>
+<branch type="IF" condition="${numero} in (5, 10)">
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Eu sou o número ${numero}!</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2025-07-13T13:26:22.080837" elapsed="0.000498"/>
+</kw>
+<status status="PASS" start="2025-07-13T13:26:22.080514" elapsed="0.001082"/>
+</branch>
+<branch type="ELSE">
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Eu não sou o número 5 e nem o 10!</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="NOT RUN" start="2025-07-13T13:26:22.085082" elapsed="0.000190"/>
+</kw>
+<status status="NOT RUN" start="2025-07-13T13:26:22.082000" elapsed="0.003459"/>
+</branch>
+<status status="PASS" start="2025-07-13T13:26:22.080475" elapsed="0.005168"/>
+</if>
+<var name="${NUMERO}">10</var>
+<status status="PASS" start="2025-07-13T13:26:22.080219" elapsed="0.005474"/>
+</iter>
+<iter>
+<if>
+<branch type="IF" condition="${numero} in (5, 10)">
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Eu sou o número ${numero}!</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="NOT RUN" start="2025-07-13T13:26:22.086404" elapsed="0.000077"/>
+</kw>
+<status status="NOT RUN" start="2025-07-13T13:26:22.086121" elapsed="0.000450"/>
+</branch>
+<branch type="ELSE">
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Eu não sou o número 5 e nem o 10!</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2025-07-13T13:26:22.086792" elapsed="0.007998"/>
+</kw>
+<status status="PASS" start="2025-07-13T13:26:22.086650" elapsed="0.008708"/>
+</branch>
+<status status="PASS" start="2025-07-13T13:26:22.086099" elapsed="0.010263"/>
+</if>
+<var name="${NUMERO}">26</var>
+<status status="PASS" start="2025-07-13T13:26:22.085968" elapsed="0.010785"/>
+</iter>
+<iter>
+<if>
+<branch type="IF" condition="${numero} in (5, 10)">
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Eu sou o número ${numero}!</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="NOT RUN" start="2025-07-13T13:26:22.098315" elapsed="0.000340"/>
+</kw>
+<status status="NOT RUN" start="2025-07-13T13:26:22.097876" elapsed="0.000965"/>
+</branch>
+<branch type="ELSE">
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Eu não sou o número 5 e nem o 10!</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2025-07-13T13:26:22.099249" elapsed="0.002845"/>
+</kw>
+<status status="PASS" start="2025-07-13T13:26:22.098952" elapsed="0.003501"/>
+</branch>
+<status status="PASS" start="2025-07-13T13:26:22.097831" elapsed="0.004924"/>
+</if>
+<var name="${NUMERO}">44</var>
+<status status="PASS" start="2025-07-13T13:26:22.097519" elapsed="0.005330"/>
+</iter>
+<iter>
+<if>
+<branch type="IF" condition="${numero} in (5, 10)">
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Eu sou o número ${numero}!</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="NOT RUN" start="2025-07-13T13:26:22.104179" elapsed="0.000124"/>
+</kw>
+<status status="NOT RUN" start="2025-07-13T13:26:22.103773" elapsed="0.000679"/>
+</branch>
+<branch type="ELSE">
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Eu não sou o número 5 e nem o 10!</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2025-07-13T13:26:22.104783" elapsed="0.001831"/>
+</kw>
+<status status="PASS" start="2025-07-13T13:26:22.104577" elapsed="0.002478"/>
+</branch>
+<status status="PASS" start="2025-07-13T13:26:22.103732" elapsed="0.003619"/>
+</if>
+<var name="${NUMERO}">4</var>
+<status status="PASS" start="2025-07-13T13:26:22.103491" elapsed="0.004024"/>
+</iter>
+<iter>
+<if>
+<branch type="IF" condition="${numero} in (5, 10)">
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Eu sou o número ${numero}!</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2025-07-13T13:26:22.109447" elapsed="0.011265"/>
+</kw>
+<status status="PASS" start="2025-07-13T13:26:22.108926" elapsed="0.012334"/>
+</branch>
+<branch type="ELSE">
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Eu não sou o número 5 e nem o 10!</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="NOT RUN" start="2025-07-13T13:26:22.121938" elapsed="0.000279"/>
+</kw>
+<status status="NOT RUN" start="2025-07-13T13:26:22.121480" elapsed="0.001117"/>
+</branch>
+<status status="PASS" start="2025-07-13T13:26:22.108880" elapsed="0.014004"/>
+</if>
+<var name="${NUMERO}">5</var>
+<status status="PASS" start="2025-07-13T13:26:22.108624" elapsed="0.014371"/>
+</iter>
+<iter>
+<if>
+<branch type="IF" condition="${numero} in (5, 10)">
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Eu sou o número ${numero}!</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="NOT RUN" start="2025-07-13T13:26:22.139183" elapsed="0.000386"/>
+</kw>
+<status status="NOT RUN" start="2025-07-13T13:26:22.137454" elapsed="0.002529"/>
+</branch>
+<branch type="ELSE">
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Eu não sou o número 5 e nem o 10!</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2025-07-13T13:26:22.160718" elapsed="0.001688"/>
+</kw>
+<status status="PASS" start="2025-07-13T13:26:22.143175" elapsed="0.019722"/>
+</branch>
+<status status="PASS" start="2025-07-13T13:26:22.128991" elapsed="0.034183"/>
+</if>
+<var name="${NUMERO}">61</var>
+<status status="PASS" start="2025-07-13T13:26:22.128607" elapsed="0.034702"/>
+</iter>
+<iter>
+<if>
+<branch type="IF" condition="${numero} in (5, 10)">
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Eu sou o número ${numero}!</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="NOT RUN" start="2025-07-13T13:26:22.169887" elapsed="0.006391"/>
+</kw>
+<status status="NOT RUN" start="2025-07-13T13:26:22.164390" elapsed="0.012585"/>
+</branch>
+<branch type="ELSE">
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Eu não sou o número 5 e nem o 10!</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2025-07-13T13:26:22.177540" elapsed="0.010422"/>
+</kw>
+<status status="PASS" start="2025-07-13T13:26:22.177176" elapsed="0.011228"/>
+</branch>
+<status status="PASS" start="2025-07-13T13:26:22.164355" elapsed="0.024357"/>
+</if>
+<var name="${NUMERO}">97</var>
+<status status="PASS" start="2025-07-13T13:26:22.164134" elapsed="0.024644"/>
+</iter>
+<iter>
+<if>
+<branch type="IF" condition="${numero} in (5, 10)">
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Eu sou o número ${numero}!</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="NOT RUN" start="2025-07-13T13:26:22.190001" elapsed="0.000154"/>
+</kw>
+<status status="NOT RUN" start="2025-07-13T13:26:22.189527" elapsed="0.000804"/>
+</branch>
+<branch type="ELSE">
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Eu não sou o número 5 e nem o 10!</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2025-07-13T13:26:22.219256" elapsed="0.012791"/>
+</kw>
+<status status="PASS" start="2025-07-13T13:26:22.210674" elapsed="0.021904"/>
+</branch>
+<status status="PASS" start="2025-07-13T13:26:22.189482" elapsed="0.043542"/>
+</if>
+<var name="${NUMERO}">80</var>
+<status status="PASS" start="2025-07-13T13:26:22.189227" elapsed="0.048078"/>
+</iter>
+<iter>
+<if>
+<branch type="IF" condition="${numero} in (5, 10)">
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Eu sou o número ${numero}!</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="NOT RUN" start="2025-07-13T13:26:22.238699" elapsed="0.000122"/>
+</kw>
+<status status="NOT RUN" start="2025-07-13T13:26:22.238261" elapsed="0.000996"/>
+</branch>
+<branch type="ELSE">
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Eu não sou o número 5 e nem o 10!</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2025-07-13T13:26:22.239668" elapsed="0.032873"/>
+</kw>
+<status status="PASS" start="2025-07-13T13:26:22.239402" elapsed="0.033558"/>
+</branch>
+<status status="PASS" start="2025-07-13T13:26:22.238204" elapsed="0.035067"/>
+</if>
+<var name="${NUMERO}">9</var>
+<status status="PASS" start="2025-07-13T13:26:22.237936" elapsed="0.035449"/>
+</iter>
+<iter>
+<if>
+<branch type="IF" condition="${numero} in (5, 10)">
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Eu sou o número ${numero}!</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="NOT RUN" start="2025-07-13T13:26:22.275645" elapsed="0.000326"/>
+</kw>
+<status status="NOT RUN" start="2025-07-13T13:26:22.274563" elapsed="0.001757"/>
+</branch>
+<branch type="ELSE">
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Eu não sou o número 5 e nem o 10!</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2025-07-13T13:26:22.276775" elapsed="0.004358"/>
+</kw>
+<status status="PASS" start="2025-07-13T13:26:22.276518" elapsed="0.004966"/>
+</branch>
+<status status="PASS" start="2025-07-13T13:26:22.274466" elapsed="0.007657"/>
+</if>
+<var name="${NUMERO}">111</var>
+<status status="PASS" start="2025-07-13T13:26:22.274054" elapsed="0.008193"/>
+</iter>
+<var>${NUMERO}</var>
+<value>@{LISTA_NUMEROS}</value>
+<status status="PASS" start="2025-07-13T13:26:22.079637" elapsed="0.204069"/>
+</for>
+<status status="PASS" start="2025-07-13T13:26:22.077810" elapsed="0.206256"/>
+</kw>
+<status status="PASS" start="2025-07-13T13:26:22.076662" elapsed="0.208385"/>
+</test>
+<doc>Vamos aprender a fazer LOOPS usando o Robot Framework!!</doc>
+<status status="PASS" start="2025-07-13T13:26:22.023459" elapsed="0.270062"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="UsandoLoops" id="s1" pass="1" fail="0" skip="0">UsandoLoops</stat>
+</suite>
+</statistics>
+<errors>
+<msg time="2025-07-13T13:26:21.964391" level="WARN">Error in file 'c:\Projects\CursoUdemy\RobotFramework\ExemplosEstruturas\UsandoLoops.robot' on line 9: Singular section headers like '*** Test Case ***' are deprecated. Use plural format like '*** Test Cases ***' instead.</msg>
+</errors>
+</robot>

@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.3.2 (Python 3.13.5 on win32)" generated="2025-07-13T11:36:26.933523" rpa="false" schemaversion="5">
+<suite id="s1" name="ExemplosArgumentos" source="c:\Projects\CursoUdemy\RobotFramework\VariaveisEscoposArgumentos\ExemplosArgumentos.robot">
+<test id="s1-t1" name="Caso de teste de exemplo 01" line="10">
+<kw name="Uma keyword qualquer 01">
+<kw name="Uma subkeyword com argumentos">
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-07-13T11:36:27.009448" level="INFO">Nome Usuário: Bruno Silva</msg>
+<arg>Nome Usuário: ${NOME_USUARIO}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-07-13T11:36:27.004055" elapsed="0.017176"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-07-13T11:36:27.022409" level="INFO">Email: bruno_silva@teste.com.br</msg>
+<arg>Email: ${EMAIL_USUARIO}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-07-13T11:36:27.021697" elapsed="0.002370"/>
+</kw>
+<arg>Bruno Silva</arg>
+<arg>bruno_silva@teste.com.br</arg>
+<status status="PASS" start="2025-07-13T11:36:27.000944" elapsed="0.025050"/>
+</kw>
+<kw name="Uma subkeyword com argumentos">
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-07-13T11:36:27.033881" level="INFO">Nome Usuário: May Fernandes</msg>
+<arg>Nome Usuário: ${NOME_USUARIO}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-07-13T11:36:27.031397" elapsed="0.002881"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-07-13T11:36:27.035034" level="INFO">Email: mayfernandes@exemplo.com.br</msg>
+<arg>Email: ${EMAIL_USUARIO}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-07-13T11:36:27.034629" elapsed="0.000676"/>
+</kw>
+<arg>${PESSOA.nome}</arg>
+<arg>${PESSOA.email}</arg>
+<status status="PASS" start="2025-07-13T11:36:27.026533" elapsed="0.009016"/>
+</kw>
+<kw name="Uma subkeyword com retorno">
+<kw name="Set Variable If" owner="BuiltIn">
+<msg time="2025-07-13T11:36:27.038631" level="INFO">${MENSAGEM} = Não autorizado! O usuário Bruno Silva é menor de idade!</msg>
+<var>${MENSAGEM}</var>
+<arg>${IDADE_USUARIO} &lt; 18</arg>
+<arg>Não autorizado! O usuário ${NOME_USUARIO} é menor de idade!</arg>
+<arg>OK! O usuário ${NOME_USUARIO} é maior de idade!</arg>
+<doc>Sets variable based on the given condition.</doc>
+<status status="PASS" start="2025-07-13T11:36:27.036585" elapsed="0.027781"/>
+</kw>
+<return>
+<value>${MENSAGEM}</value>
+<status status="PASS" start="2025-07-13T11:36:27.065983" elapsed="0.000273"/>
+</return>
+<msg time="2025-07-13T11:36:27.067653" level="INFO">${MENSAGEM_ALERTA} = Não autorizado! O usuário Bruno Silva é menor de idade!</msg>
+<var>${MENSAGEM_ALERTA}</var>
+<arg>Bruno Silva</arg>
+<arg>17</arg>
+<status status="PASS" start="2025-07-13T11:36:27.035896" elapsed="0.031998"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-07-13T11:36:27.068572" level="INFO">Não autorizado! O usuário Bruno Silva é menor de idade!</msg>
+<arg>${MENSAGEM_ALERTA}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-07-13T11:36:27.068196" elapsed="0.000621"/>
+</kw>
+<kw name="Uma subkeyword com retorno">
+<kw name="Set Variable If" owner="BuiltIn">
+<msg time="2025-07-13T11:36:27.108328" level="INFO">${MENSAGEM} = OK! O usuário May Fernandes é maior de idade!</msg>
+<var>${MENSAGEM}</var>
+<arg>${IDADE_USUARIO} &lt; 18</arg>
+<arg>Não autorizado! O usuário ${NOME_USUARIO} é menor de idade!</arg>
+<arg>OK! O usuário ${NOME_USUARIO} é maior de idade!</arg>
+<doc>Sets variable based on the given condition.</doc>
+<status status="PASS" start="2025-07-13T11:36:27.107359" elapsed="0.001221"/>
+</kw>
+<return>
+<value>${MENSAGEM}</value>
+<status status="PASS" start="2025-07-13T11:36:27.108821" elapsed="0.000217"/>
+</return>
+<msg time="2025-07-13T11:36:27.109472" level="INFO">${MENSAGEM_ALERTA} = OK! O usuário May Fernandes é maior de idade!</msg>
+<var>${MENSAGEM_ALERTA}</var>
+<arg>${PESSOA.nome}</arg>
+<arg>${PESSOA.idade}</arg>
+<status status="PASS" start="2025-07-13T11:36:27.070272" elapsed="0.039535"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-07-13T11:36:27.110568" level="INFO">OK! O usuário May Fernandes é maior de idade!</msg>
+<arg>${MENSAGEM_ALERTA}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-07-13T11:36:27.110157" elapsed="0.000997"/>
+</kw>
+<status status="PASS" start="2025-07-13T11:36:26.996111" elapsed="0.115380"/>
+</kw>
+<status status="PASS" start="2025-07-13T11:36:26.994497" elapsed="0.129776"/>
+</test>
+<test id="s1-t2" name="Caso de teste formatacao de email" line="13">
+<kw name="Customizar email">
+<kw name="Generate Random String" owner="String">
+<msg time="2025-07-13T11:36:27.135929" level="INFO">${STRING_ALEATORIA} = RL6Z0Xpr</msg>
+<var>${STRING_ALEATORIA}</var>
+<doc>Generates a string with a desired ``length`` from the given ``chars``.</doc>
+<status status="PASS" start="2025-07-13T11:36:27.135579" elapsed="0.000637"/>
+</kw>
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2025-07-13T11:36:27.137078" level="INFO">${EMAIL} = LucasCamargoRL6Z0Xpr@testerobot.com</msg>
+<var>${EMAIL}</var>
+<arg>${NOME}${SOBRENOME}${STRING_ALEATORIA}@testerobot.com</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2025-07-13T11:36:27.136466" elapsed="0.000802"/>
+</kw>
+<return>
+<value>${EMAIL}</value>
+<status status="PASS" start="2025-07-13T11:36:27.137443" elapsed="0.000151"/>
+</return>
+<msg time="2025-07-13T11:36:27.137900" level="INFO">${EMAIL_FORMATADO} = LucasCamargoRL6Z0Xpr@testerobot.com</msg>
+<var>${EMAIL_FORMATADO}</var>
+<arg>Lucas</arg>
+<arg>Camargo</arg>
+<status status="PASS" start="2025-07-13T11:36:27.134888" elapsed="0.003181"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>${EMAIL_FORMATADO}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2025-07-13T11:36:27.143146" elapsed="0.002427"/>
+</kw>
+<status status="PASS" start="2025-07-13T11:36:27.132292" elapsed="0.015638"/>
+</test>
+<doc>Exemplo de uso de variáveis como argumentos em Keywords</doc>
+<status status="PASS" start="2025-07-13T11:36:26.938858" elapsed="0.223135"/>
+</suite>
+<statistics>
+<total>
+<stat pass="2" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="ExemplosArgumentos" id="s1" pass="2" fail="0" skip="0">ExemplosArgumentos</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
